@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="Prudence Health Gym, Old Post Office Road, Samastipur — fully AC gym with updated equipment. Rated 4.9 stars. Open daily 5 AM – 9 PM." />
+<link rel="icon" href="data:," />
+<title>Prudence Health Gym — Samastipur | Train Hard. Stay Consistent.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0D0E10; --panel:#17181C; --panel2:#1E2025; --line:#2A2D33;
+    --volt:#D7FF3E; --white:#F0F2EF; --muted:#9BA0A6; --green:#22C55E; --wa:#25D366;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--white);font-family:"Inter",system-ui,sans-serif;font-size:16px;line-height:1.6;padding-bottom:78px}
+  @media(min-width:820px){body{padding-bottom:0}}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .cond{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--volt)}
+  .badge-open{display:inline-flex;align-items:center;gap:7px;background:rgba(34,197,94,.14);color:#4ADE80;border:1px solid rgba(34,197,94,.4);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px}
+  .badge-open .dot{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 3px rgba(34,197,94,.25)}
+  .badge-closed{display:inline-flex;align-items:center;gap:7px;background:rgba(239,68,68,.12);color:#F87171;border:1px solid rgba(239,68,68,.4);font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px}
+  .badge-closed .dot{width:8px;height:8px;border-radius:50%;background:#EF4444;box-shadow:0 0 0 3px rgba(239,68,68,.2)}
+  /* top bar */
+  .topbar{position:sticky;top:0;z-index:50;background:rgba(13,14,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .topbar-in{display:flex;align-items:center;gap:14px;padding:12px 20px;max-width:1160px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .brand-mark{width:42px;height:42px;flex:0 0 42px;background:var(--volt);color:#0D0E10;display:grid;place-items:center;font-family:"Oswald",sans-serif;font-weight:700;font-size:24px;transform:skewX(-8deg)}
+  .brand-name{font-family:"Oswald",sans-serif;font-weight:700;font-size:21px;line-height:1.02;text-transform:uppercase}
+  .brand-name span{color:var(--volt)}
+  .brand-sub{font-size:11px;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}
+  .topbar nav{display:none;gap:26px;margin-left:auto}
+  .topbar nav a{text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .topbar nav a:hover{color:var(--volt)}
+  @media(min-width:900px){.topbar nav{display:flex}}
+  .top-call{margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;background:var(--volt);color:#0D0E10;text-decoration:none;font-weight:700;font-size:15px;padding:10px 18px}
+  @media(min-width:900px){.top-call{margin-left:0}}
+  /* hero */
+  .hero{position:relative;padding:64px 0 48px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80") center/cover;opacity:.22;z-index:0}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,14,16,.55),var(--bg) 92%);z-index:0}
+  .hero .wrap{position:relative;z-index:1}
+  .hero h1{font-family:"Oswald",sans-serif;font-size:clamp(46px,8vw,84px);line-height:.98;margin:16px 0 18px;font-weight:700;text-transform:uppercase}
+  .hero h1 span{color:var(--volt)}
+  .hero p.lead{font-size:18px;color:#C9CDD2;margin:0 0 24px;max-width:56ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:13px 26px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:"Inter",sans-serif}
+  .btn-volt{background:var(--volt);color:#0D0E10}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-ghost{background:transparent;color:var(--white);border:2px solid var(--line)}
+  .rating{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:15px;color:#C9CDD2}
+  .stars{color:var(--volt);letter-spacing:2px;font-size:18px}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:18px;color:var(--muted);font-size:14px}
+  .trust b{color:var(--white)}
+  /* stats band */
+  .stats-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+  .stats-band .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+  @media(min-width:800px){.stats-band .wrap{grid-template-columns:repeat(4,1fr)}}
+  .stat{padding:24px 18px;text-align:center;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat b{font-family:"Oswald",sans-serif;font-size:34px;display:block;color:var(--volt);line-height:1.1}
+  .stat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  /* sections */
+  section{padding:52px 0}
+  section h2{font-family:"Oswald",sans-serif;font-size:clamp(32px,5vw,46px);line-height:1.05;margin:10px 0 12px;font-weight:700;text-transform:uppercase}
+  section h2 span{color:var(--volt)}
+  section .sub{color:var(--muted);max-width:64ch;margin:0 0 30px}
+  /* schedule — the centerpiece */
+  .schedule{display:grid;gap:10px}
+  @media(min-width:760px){.schedule{grid-template-columns:repeat(7,1fr)}}
+  .day{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 14px;text-align:center}
+  .day.today{border-color:var(--volt);background:var(--panel2);box-shadow:0 0 0 1px var(--volt)}
+  .day .d{font-family:"Oswald",sans-serif;font-size:17px;text-transform:uppercase;letter-spacing:.06em}
+  .day.today .d{color:var(--volt)}
+  .day .t{font-size:14px;color:var(--muted);margin-top:4px;line-height:1.5}
+  .day.today .t{color:var(--white)}
+  .today-tag{display:inline-block;background:var(--volt);color:#0D0E10;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-top:8px}
+  /* training */
+  .train{display:grid;gap:16px}
+  @media(min-width:700px){.train{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.train{grid-template-columns:repeat(4,1fr)}}
+  .tcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .tcard img{width:100%;height:170px;object-fit:cover;background:#222}
+  .tcard .body{padding:20px}
+  .tcard h3{font-family:"Oswald",sans-serif;font-size:20px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.03em}
+  .tcard p{margin:0;color:var(--muted);font-size:14px}
+  /* why */
+  .why{display:grid;gap:14px}
+  @media(min-width:800px){.why{grid-template-columns:repeat(3,1fr)}}
+  .why-item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .why-item .n{font-family:"Oswald",sans-serif;font-size:15px;font-weight:700;color:var(--volt)}
+  .why-item h3{font-family:"Oswald",sans-serif;font-size:19px;margin:8px 0 6px;text-transform:uppercase}
+  .why-item p{margin:0;color:var(--muted);font-size:14px}
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:800px){.gallery{grid-template-columns:repeat(4,1fr)}}
+  .gallery figure{margin:0;border-radius:12px;overflow:hidden;background:#222;position:relative}
+  .gallery img{width:100%;height:200px;object-fit:cover}
+  .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-size:13px;font-weight:600}
+  .note{font-size:13px;color:var(--muted);margin-top:12px}
+  /* reviews */
+  .reviews{display:grid;gap:16px}
+  @media(min-width:800px){.reviews{grid-template-columns:repeat(3,1fr)}}
+  .review{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
+  .review .stars{font-size:15px}
+  .review p{font-family:"Oswald",sans-serif;font-size:19px;line-height:1.35;margin:12px 0;text-transform:uppercase;letter-spacing:.02em}
+  .review small{color:var(--muted)}
+  /* form */
+  .form-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px;max-width:640px}
+  .form-card label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}
+  .form-card label:first-of-type{margin-top:0}
+  .form-card input,.form-card select,.form-card textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:8px;font:inherit;font-size:15px;background:var(--panel2);color:var(--white)}
+  .form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid var(--volt);outline-offset:1px;border-color:var(--volt)}
+  .form-card .btn{width:100%;margin-top:20px}
+  .form-note{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+  /* contact */
+  .contact-grid{display:grid;gap:14px}
+  @media(min-width:800px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
+  .contact-box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;text-decoration:none}
+  .contact-box h3{margin:0 0 4px;font-size:16px;font-family:"Oswald",sans-serif;text-transform:uppercase}
+  .contact-box p{margin:0;color:var(--muted);font-size:14px}
+  .contact-box .go{color:var(--volt);font-weight:700;font-size:14px}
+  footer{background:#08090A;border-top:1px solid var(--line);padding:36px 0 30px;margin-top:20px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
+  footer h3{font-family:"Oswald",sans-serif;color:#fff;font-size:22px;margin:0 0 6px;text-transform:uppercase}
+  footer p{margin:0;font-size:14px;color:var(--muted);max-width:56ch}
+  footer .credit{font-size:12px;color:#5A5E63;margin-top:16px}
+  .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(13,14,16,.96);border-top:1px solid var(--line)}
+  .sticky-cta a{flex:1}
+  @media(min-width:820px){.sticky-cta{display:none}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark">P</span>
+      <span><span class="brand-name">Prudence <span>Health Gym</span></span><br><span class="brand-sub">Samastipur · Bihar</span></span>
+    </a>
+    <nav>
+      <a href="#schedule">Schedule</a>
+      <a href="#training">Training</a>
+      <a href="#why">Why Us</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="top-call" href="tel:+919122705945">📞 Join Now</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Gym · Samastipur's 1st Choice</span>
+      <h1>Show up.<br><span>We'll handle the rest.</span></h1>
+      <div class="rating"><span class="stars">★★★★★</span><span><b>4.9</b> · 43 Google reviews</span></div>
+      <p class="lead">Prudence Health Gym — Old Post Office Road, Samastipur. Fully air-conditioned, updated equipment, good space. Samastipur walon ki pehli pasand.</p>
+      <div class="hero-cta">
+        <a class="btn btn-volt" href="#join">Start Training →</a>
+        <a class="btn btn-wa" href="https://wa.me/919122705945?text=Hi%20Prudence%20Health%20Gym%2C%20I%20want%20to%20know%20about%20joining." target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+      <p><span id="openBadge" class="badge-open"><span class="dot"></span><span id="openText">Open now</span></span></p>
+      <div class="trust">
+        <span><b>Daily</b> · 5:00 AM – 9:00 PM</span>
+        <span>📍 Old Post Office Road, near Raheem Complex</span>
+        <span>📞 +91 91227 05945</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-band">
+    <div class="wrap">
+      <div class="stat"><b>4.9 ★</b><span>Google Rating</span></div>
+      <div class="stat"><b>43</b><span>Reviews</span></div>
+      <div class="stat"><b>5 AM – 9 PM</b><span>Open Daily</span></div>
+      <div class="stat"><b>100% AC</b><span>Fully Air-Conditioned</span></div>
+    </div>
+  </div>
+
+  <section id="schedule">
+    <div class="wrap">
+      <span class="eyebrow">The Schedule</span>
+      <h2>Train <span>every day.</span> 5 AM to 9 PM.</h2>
+      <p class="sub">Subah ya shaam — jab aapko suit kare. Aaj ka din highlight kiya gaya hai.</p>
+      <div class="schedule" id="scheduleGrid">
+        <div class="day" data-day="1"><div class="d">Mon</div><div class="t">5:00 AM – 9:00 PM</div></div>
+        <div class="day" data-day="2"><div class="d">Tue</div><div class="t">5:00 AM – 9:00 PM</div></div>
+        <div class="day" data-day="3"><div class="d">Wed</div><div class="t">5:00 AM – 9:00 PM</div></div>
+        <div class="day" data-day="4"><div class="d">Thu</div><div class="t">5:00 AM – 9:00 PM</div></div>
+        <div class="day" data-day="5"><div class="d">Fri</div><div class="t">5:00 AM – 9:00 PM</div></div>
+        <div class="day" data-day="6"><div class="d">Sat</div><div class="t">5:00 AM – 9:00 PM</div></div>
+        <div class="day" data-day="0"><div class="d">Sun</div><div class="t">5:00 AM – 9:00 PM</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="training">
+    <div class="wrap">
+      <span class="eyebrow">Training</span>
+      <h2>Your goal. <span>Your plan.</span></h2>
+      <p class="sub">Strength, cardio ya overall fitness — har goal ke liye sahi training aur sahi equipment.</p>
+      <div class="train">
+        <div class="tcard"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Strength training" loading="lazy" onerror="this.style.display='none'" /><div class="body"><h3>Strength Training</h3><p>Free weights aur machines — muscle build karein, sahi form ke saath.</p></div></div>
+        <div class="tcard"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80" alt="Workout" loading="lazy" onerror="this.style.display='none'" /><div class="body"><h3>Cardio Zone</h3><p>Treadmill, cycling aur cardio — stamina aur fat loss ke liye.</p></div></div>
+        <div class="tcard"><img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=800&q=80" alt="Personal training" loading="lazy" onerror="this.style.display='none'" /><div class="body"><h3>Weight Training</h3><p>Structured weight programs — beginners se lekar advanced lifters tak.</p></div></div>
+        <div class="tcard"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=80" alt="Fitness training" loading="lazy" onerror="this.style.display='none'" /><div class="body"><h3>Functional Fitness</h3><p>Full-body movement, flexibility aur everyday strength.</p></div></div>
+      </div>
+      <p class="note">Photos shown are sample images. Gym ki asli photos aur equipment ki tasveerein jald hi yahan add ki jayengi.</p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <span class="eyebrow">Why Prudence</span>
+      <h2>Samastipur walon ki <span>1st choice.</span></h2>
+      <p class="sub">Reviews mein members ne khud likha hai — good environment, good space, fully AC, updated equipment.</p>
+      <div class="why">
+        <div class="why-item"><div class="n">01</div><h3>Fully Air-Conditioned</h3><p>Garmi ho ya baarish — andar ka mahaul hamesha comfortable, har season mein.</p></div>
+        <div class="why-item"><div class="n">02</div><h3>Updated Equipment</h3><p>Modern machines aur free weights — har muscle group ke liye sahi tools.</p></div>
+        <div class="why-item"><div class="n">03</div><h3>Good Space &amp; Environment</h3><p>Spacious floor, achha mahaul — bheed nahi, focus hai. Members ki pehli pasand.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <span class="eyebrow">Members Say It Best</span>
+      <h2>4.9 stars. <span>43 reviews.</span></h2>
+      <div class="reviews">
+        <div class="review"><span class="stars">★★★★★</span><p>"Good environment. Good space. Fully air conditioner. Updated equipment."</p><small>— Google review, Prudence Health Gym</small></div>
+        <div class="review"><span class="stars">★★★★★</span><p>"My 1st choice. Also Samastipur walon ka 1st choice."</p><small>— Google review, Prudence Health Gym</small></div>
+        <div class="review"><span class="stars">★★★★★</span><p>"4.9-star rated by 43 members — Samastipur's most-loved gym."</p><small>— Google reviews summary</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <span class="eyebrow">Join The Gym</span>
+      <h2>Start <span>today.</span></h2>
+      <p class="sub">Form bhariye — aapki enquiry seedha WhatsApp par Prudence Health Gym ko jayegi.</p>
+      <form class="form-card" id="joinForm">
+        <label for="f-name">Aapka naam *</label>
+        <input id="f-name" name="name" type="text" placeholder="Apna naam likhein" required />
+        <label for="f-goal">Aapka fitness goal *</label>
+        <select id="f-goal" name="goal" required>
+          <option value="" selected>Select karein</option>
+          <option>Muscle gain / Strength</option>
+          <option>Weight loss / Fat loss</option>
+          <option>General fitness</option>
+          <option>Other</option>
+        </select>
+        <label for="f-time">Preferred time</label>
+        <select id="f-time" name="time">
+          <option value="" selected>Select karein</option>
+          <option>Morning (5 AM – 9 AM)</option>
+          <option>Daytime</option>
+          <option>Evening (4 PM – 9 PM)</option>
+        </select>
+        <label for="f-phone">Mobile number *</label>
+        <input id="f-phone" name="phone" type="tel" placeholder="10-digit mobile number" pattern="[0-9+ ]{10,15}" required />
+        <button class="btn btn-volt" type="submit">Send Enquiry on WhatsApp →</button>
+        <p class="form-note">Enquiry bhejte hi WhatsApp khul jayega — koi fee ya payment is form mein nahi mangi jati.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h2>Seedha <span>baat karein.</span></h2>
+      <div class="contact-grid">
+        <a class="contact-box" href="tel:+919122705945"><h3>📞 Call Karein</h3><p>+91 91227 05945</p><span class="go">Call now →</span></a>
+        <a class="contact-box" href="https://wa.me/919122705945?text=Hi%20Prudence%20Health%20Gym%2C%20I%20want%20to%20know%20about%20joining." target="_blank" rel="noopener"><h3>💬 WhatsApp Karein</h3><p>Chat par joining enquiry bhejein</p><span class="go">Open WhatsApp →</span></a>
+        <a class="contact-box" href="https://www.instagram.com/newprudencehealthgym" target="_blank" rel="noopener"><h3>📸 Instagram</h3><p>@newprudencehealthgym</p><span class="go">Follow us →</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Prudence Health Gym</h3>
+      <p>Old Post Office Road, near Raheem Complex, Samastipur, Bihar 848101 · +91 91227 05945</p>
+    </div>
+    <div>
+      <p><b style="color:#fff">Timings</b><br>Open daily: 5:00 AM – 9:00 PM</p>
+    </div>
+  </div>
+  <div class="wrap"><p class="credit">Demo website by Web Wala · Photos shown are sample images</p></div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn btn-wa" href="https://wa.me/919122705945?text=Hi%20Prudence%20Health%20Gym%2C%20I%20want%20to%20know%20about%20joining." target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-volt" href="tel:+919122705945">Call Now</a>
+</div>
+
+<script>
+(function(){
+  // Hours: daily 05:00-21:00
+  var now = new Date();
+  var day = now.getDay();
+  var mins = now.getHours()*60 + now.getMinutes();
+  var open = (mins>=300 && mins<1260);
+  var badge = document.getElementById('openBadge');
+  var text = document.getElementById('openText');
+  if(open){
+    badge.className='badge-open';
+    text.textContent='Open now · Closes 9:00 PM';
+  }else{
+    badge.className='badge-closed';
+    if(mins<300){ text.textContent='Closed now · Opens today 5:00 AM'; }
+    else { text.textContent='Closed now · Opens tomorrow 5:00 AM'; }
+  }
+  var days=document.querySelectorAll('#scheduleGrid .day');
+  days.forEach(function(d){
+    if(parseInt(d.getAttribute('data-day'),10)===day){
+      d.classList.add('today');
+      var tag=document.createElement('span');
+      tag.className='today-tag'; tag.textContent='Today';
+      d.appendChild(tag);
+    }
+  });
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('f-name').value.trim();
+    var goal=document.getElementById('f-goal').value;
+    var time=document.getElementById('f-time').value;
+    var phone=document.getElementById('f-phone').value.trim();
+    var text='Hi Prudence Health Gym, I want to know about joining.%0A%0AName: '+encodeURIComponent(name)+'%0AGoal: '+encodeURIComponent(goal);
+    if(time){ text+='%0APreferred time: '+encodeURIComponent(time); }
+    text+='%0AMobile: '+encodeURIComponent(phone);
+    window.open('https://wa.me/919122705945?text='+text,'_blank');
+  });
+})();
+</script>
+</body>
+</html>
